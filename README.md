@@ -12,6 +12,7 @@ https://tinyobjects.studio/the-game-exe/       →  /the-game-exe/       (The_Ga
 https://tinyobjects.studio/arcana/privacy/     →  /arcana/privacy/     (Arcana Desk privacy)
 https://tinyobjects.studio/arcana/terms/       →  /arcana/terms/       (Arcana Desk terms)
 https://tinyobjects.studio/liber-magick/privacy/ → /liber-magick/privacy/ (Liber Magick privacy)
+https://tinyobjects.studio/liber-magick/support/ → /liber-magick/support/ (Liber Magick support)
 https://tinyobjects.studio/pois-tracker/       →  /pois-tracker/       (POIS Tracker landing)
 https://tinyobjects.studio/pois-tracker/guide/ →  /pois-tracker/guide/ (POIS Tracker guide)
 ```
@@ -82,7 +83,7 @@ would therefore be destroyed:
 | `arcana/` | Hand-written landing, privacy and terms for Arcana Desk. Not part of the Next export, but live, linked from the home and listed in the sitemap |
 | `relay/` | Hand-written landing for RELAY, plus its own favicons and OG image. Same deal as `arcana/` |
 | `the-game-exe/` | Hand-written landing for The_Game.exe, with its screenshots, self-hosted fonts and OG image |
-| `liber-magick/` | Hand-written privacy policy for Liber Magick (unreleased, not linked from the home). Its URL goes in the App Store and Google Play listings |
+| `liber-magick/` | Hand-written privacy policy and support page for Liber Magick (unreleased, not linked from the home). Their URLs go in the App Store and Google Play listings |
 | `CNAME`, `.nojekyll` | **Rule 2** — the domain and the CSS |
 | `robots.txt`, `sitemap.xml` | Hand-maintained; the studio sitemap must stay POIS-free |
 | `README.md` | This file |
@@ -101,6 +102,7 @@ curl -sI https://tinyobjects.studio/arcana/ | head -1                # 200  ← 
 curl -sI https://tinyobjects.studio/relay/ | head -1                 # 200  ← must not break
 curl -sI https://tinyobjects.studio/the-game-exe/ | head -1          # 200  ← must not break
 curl -sI https://tinyobjects.studio/liber-magick/privacy/ | head -1  # 200  ← must not break
+curl -sI https://tinyobjects.studio/liber-magick/support/ | head -1  # 200  ← must not break
 curl -s https://tinyobjects.studio/ | grep -c pois                   # 0    ← no POIS on home
 curl -s https://tinyobjects.studio/sitemap.xml | grep -c pois        # 0    ← nor in the sitemap
 curl -s https://tinyobjects.studio/ | grep -c 'href="/arcana"'       # 1    ← Arcana row still links
